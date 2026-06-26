@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+# never commit a real board / local state
+.agent-coord/
+board.json

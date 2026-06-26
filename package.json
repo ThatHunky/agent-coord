@@ -1,0 +1,33 @@
+{
+  "name": "agent-coord",
+  "version": "0.1.0",
+  "description": "A zero-dependency MCP server + Claude Code hook that lets multiple coding agents (Claude Code, Codex, …) coordinate file locks, task claims, and status messages through a shared board.",
+  "type": "module",
+  "bin": {
+    "agent-coord": "src/cli.mjs"
+  },
+  "scripts": {
+    "server": "node src/server.mjs",
+    "status": "node src/cli.mjs status",
+    "watch": "node src/cli.mjs watch",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "examples",
+    "docs"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "codex",
+    "agents",
+    "coordination",
+    "locking"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Merge the hooks block into ~/.claude/settings.json. Register the MCP server with: claude mcp add agent-coord -s user -e AGENT_COORD_AGENT=claude -- node /ABSOLUTE/PATH/TO/agent-coord/src/server.mjs",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "AGENT_COORD_AGENT=claude node /ABSOLUTE/PATH/TO/agent-coord/src/guard.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}

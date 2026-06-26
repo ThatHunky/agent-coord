@@ -1,0 +1,7 @@
+# Add to ~/.codex/config.toml so Codex can see and update the shared board.
+# Replace /ABSOLUTE/PATH/TO with where you cloned this repo.
+
+[mcp_servers.agent_coord]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/agent-coord/src/server.mjs"]
+env = { AGENT_COORD_AGENT = "codex" }
